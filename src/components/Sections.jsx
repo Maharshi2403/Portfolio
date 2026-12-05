@@ -93,14 +93,16 @@ export function Skills() {
               <ul className="skills__list">
                 {group.items.map((s) => (
                   <li className="chip" key={s.name}>
-                    <img
-                      src={s.icon}
-                      alt=""
-                      width="20"
-                      height="20"
-                      loading="lazy"
-                      className={s.mono ? "chip__icon--mono" : undefined}
-                    />
+                    {s.icon && (
+                      <img
+                        src={s.icon}
+                        alt=""
+                        width="20"
+                        height="20"
+                        loading="lazy"
+                        className={s.mono ? "chip__icon--mono" : undefined}
+                      />
+                    )}
                     {s.name}
                   </li>
                 ))}
